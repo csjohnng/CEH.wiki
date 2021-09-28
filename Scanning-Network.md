@@ -1,8 +1,8 @@
 nmap
 
 # ARP ping scan
-nmap -sn -PR <Target IP Address>       #ARP
-nmap -sn -PU <Target IP Address>       #UDP ping scan
+nmap -sn -PR <Target IP Address>       
+nmap -sn -PU <Target IP Address>       
 
 
 nmap -p -sV -sC -oA nmap 10.10.10.X    #Top 1000 Ports
