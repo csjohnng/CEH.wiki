@@ -1,8 +1,8 @@
 Welcome to the CEH wiki!
 
-1. Recon
+# 1. Recon
 
-1.1 Network:
+## 1.1 Network:
 nmap
 
 1.2 email 
