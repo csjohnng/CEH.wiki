@@ -1,4 +1,6 @@
 nmap
+# Scan Network
+nmap -sP 192.168.68.0/24
 
 # Scan host 
 ## ARP ping scan
@@ -16,4 +18,6 @@ sudo nmap -sU -sV -A -T4 -v -oN udp.txt IP_Address
 nmap -sC -sV -v -oN nmap.txt IP_Address
 
 masscan -e tun0 -p1-65535 -rate=1000 IP_Address
+
+
 
