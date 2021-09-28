@@ -10,7 +10,7 @@ nmap -sn -PE  IP_Address
 
 # Port Scan
 ## Top 1000 Ports
-nmap -p -sV -sC -oA nmap 10.10.10.X  
+nmap -sV -sC -oA nmap 10.10.10.X  
 ## UDP Ports 
 sudo nmap -sU -sV -A -T4 -v -oN udp.txt IP_Address
 nmap -sC -sV -v -oN nmap.txt IP_Address
