@@ -1,15 +1,19 @@
 nmap
 
-# ARP ping scan
-nmap -sn -PR  IP_Address     
+# Scan host 
+## ARP ping scan
+nmap -sn -PR  IP_Address    
+## UDP ARP ping scan 
 nmap -sn -PU  IP_Address  
+## ICMP ECHO
+nmap -sn -PE  IP_Address  
 
+# Port Scan
+## Top 1000 Ports
+nmap -p -sV -sC -oA nmap 10.10.10.X  
+## UDP Ports 
+sudo nmap -sU -sV -A -T4 -v -oN udp.txt IP_Address
+nmap -sC -sV -v -oN nmap.txt IP_Address
 
-nmap -p -sV -sC -oA nmap 10.10.10.X    #Top 1000 Ports
-
-sudo nmap -sU -sV -A -T4 -v -oN udp.txt <IP>
-
-nmap -sC -sV -v -oN nmap.txt <IP> 
-
-masscan -e tun0 -p1-65535 -rate=1000 <IP>
+masscan -e tun0 -p1-65535 -rate=1000 IP_Address
 
