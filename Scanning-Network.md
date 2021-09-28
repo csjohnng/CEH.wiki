@@ -9,6 +9,8 @@ nmap -sn -PR  IP_Address
 nmap -sn -PU  IP_Address  
 ## ICMP ECHO
 nmap -sn -PE  IP_Address  
+## IP Procotol ping 
+nmap -sn -PO IP_Address  
 
 # Port Scan
 ## Top 1000 Ports
