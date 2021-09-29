@@ -1,5 +1,6 @@
 # nmap
 nmap -sC -sV -oA nmap/nmap.txt -vvv 10.10.10.1
+
 nmap -sC -sV -sT -oA nmap/nmap.txt -vvv 10.10.10.1
 
 # Scan Network
