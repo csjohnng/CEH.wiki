@@ -1,3 +1,7 @@
+#Linux exploit suggester
+[https://github.com/mzet-/linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
+https://github.com/mzet-/linux-exploit-suggester
+
 # Reverse shell
 [Reverse Shell](https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet)
 
