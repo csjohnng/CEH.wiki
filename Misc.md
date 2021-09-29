@@ -1,5 +1,5 @@
-#Linux exploit suggester
-[https://github.com/mzet-/linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
+# Linux exploit suggester
+[linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
 
 https://github.com/mzet-/linux-exploit-suggester
 
