@@ -3,6 +3,8 @@ nmap -sC -sV -oA nmap/nmap.txt -vvv 10.10.10.1
 
 nmap -sC -sV -sT -oA nmap/nmap.txt -vvv 10.10.10.1
 
+nmap -sV -vv --script vuln TARGET_IP
+
 # Scan Network
 nmap -sP 192.168.68.0/24
 
