@@ -1,6 +1,5 @@
 # nmap
-
-nmap -Pn IP
+nmap -Pn IP  //bypass ICMP
 
 nmap -sC -sV -oA nmap/nmap.txt -vvv 10.10.10.1
 
