@@ -28,6 +28,8 @@ sudo nmap -sU -sV -A -T4 -v -oN udp.txt IP_Address
 
 nmap -sC -sV -v -oN nmap.txt IP_Address
 
+Following can use in conjunction with -Pn
+nmap -sS IP //Sync/Stealth scan
 nmap -sX IP //Xmas scan
 nmap -sN IP //Null Scan
 nmap -sF IP //FIN Scan
