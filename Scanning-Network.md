@@ -28,7 +28,13 @@ sudo nmap -sU -sV -A -T4 -v -oN udp.txt IP_Address
 
 nmap -sC -sV -v -oN nmap.txt IP_Address
 
+nmap -sX IP //Xmas scan
+nmap -sN IP //Null Scan
+nmap -sF IP //FIN Scan
 masscan -e tun0 -p1-65535 -rate=1000 IP_Address
+
+
+
 
 
 
