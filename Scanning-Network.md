@@ -1,11 +1,19 @@
 # nmap
 nmap -Pn IP  //bypass ICMP
 
-nmap -sC -sV -oA nmap/nmap.txt -vvv 10.10.10.1
+nmap -sC -sV -oA nmap/nmap -vvv 10.10.10.1
+-sC: default script
+-sV: Probe open ports to determine service/version info
+-oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3, and Grepable format, respectively, to the given filename.
+-oA <basename>: Output in the three major formats at once
 
 nmap -sC -sV -sT -oA nmap/nmap.txt -vvv 10.10.10.1
 
 nmap -sV -vv --script vuln TARGET_IP
+
+nmap -A -T4 scanme.nmap.org
+-A: Enable OS detection, version detection, script scanning, and traceroute
+-T4 for faster execution;
 
 # Scan Network
 nmap -sP 192.168.68.0/24
