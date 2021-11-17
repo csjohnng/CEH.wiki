@@ -1,4 +1,6 @@
 # nmap
+https://linux.die.net/man/1/nmap
+
 nmap -Pn IP  //bypass ICMP
 
 nmap -sC -sV -oA nmap/nmap -vvv 10.10.10.1
