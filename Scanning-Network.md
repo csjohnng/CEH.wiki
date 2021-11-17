@@ -4,7 +4,7 @@ nmap -Pn IP  //bypass ICMP
 nmap -sC -sV -oA nmap/nmap -vvv 10.10.10.1
 -sC: default script
 -sV: Probe open ports to determine service/version info
--oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3, and Grepable format, respectively, to the given filename.
+-oN/-oX/-oS/-oG <file>: Output scan in normal, XML, s|<rIpt kIddi3, and Grepable format, respectively, to the given filename
 -oA <basename>: Output in the three major formats at once
 
 nmap -sC -sV -sT -oA nmap/nmap.txt -vvv 10.10.10.1
