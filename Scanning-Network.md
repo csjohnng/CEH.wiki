@@ -13,8 +13,8 @@ nmap -sC -sV -sT -oA nmap/nmap.txt -vvv 10.10.10.1
 nmap -sV -vv --script vuln TARGET_IP
 
 nmap -A -T4 scanme.nmap.org
--A: Enable OS detection, version detection, script scanning, and traceroute
--T4 for faster execution;
+\-A: Enable OS detection, version detection, script scanning, and traceroute
+\-T4 for faster execution;
 
 # Scan Network
 nmap -sP 192.168.68.0/24
