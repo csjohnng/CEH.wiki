@@ -1,5 +1,5 @@
 
-    wpscan  --url http://10.10.10.16:8080/wp --enumerate p.   <- plugin
+    wpscan  --url http://10.10.10.16:8080/wp --enumerate p    <- plugin
     wpscan  --url http://10.10.10.16:8080/wp --enumerate vp   <- Emulating vulnerability plugin
     wpscan  --url http://10.10.10.16:8080/wp --enumerate vt
 
