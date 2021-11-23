@@ -5,4 +5,4 @@ protocols: Asterisk, AFP, Cisco AAA, Cisco auth, Cisco enable, CVS, Firebird, FT
     hydra -l <username> -P <full path to pass> MACHINE_IP -t 4 ssh
 
 ## Post Web Form
-    hydra -l <username> -P <wordlist> MACHINE_IP http-post-form "/:username=^USER^&password=^PASS^:F=incorrect" -V
+    hydra -l <username> -P <wordlist> MACHINE_IP http-post-form "/base_url:username=^USER^&password=^PASS^:F=incorrect" -V
