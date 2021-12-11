@@ -7,3 +7,7 @@ protocols: Asterisk, AFP, Cisco AAA, Cisco auth, Cisco enable, CVS, Firebird, FT
 ## Post Web Form
     hydra -l <username> -P <wordlist> MACHINE_IP http-post-form "/base_url:username=^USER^&password=^PASS^:F=incorrect" -V
     hydra -L <usernamelist> -P <wordlist> MACHINE_IP http-post-form "/base_url:username=^USER^&password=^PASS^:F=incorrect" -V
+
+# identify hash
+   hash-identifier
+
