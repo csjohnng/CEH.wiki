@@ -38,9 +38,10 @@ https://revshells.com
 
 
      nc -lvnp 1234
-c2 command
+#### c2 command
 
-     python -c "import pty;pty.spawn(\"/bin/bash\")")`
+      
+     python -c "import pty;pty.spawn('bin/bash')"
 
 control-Z
 
