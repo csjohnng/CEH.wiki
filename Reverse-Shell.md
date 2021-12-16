@@ -41,7 +41,7 @@ https://revshells.com
 #### c2 command
 
       
-     python -c "import pty;pty.spawn('bin/bash')"
+     python -c "import pty;pty.spawn('/bin/bash')"
 
 control-Z
 
