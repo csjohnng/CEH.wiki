@@ -45,7 +45,9 @@ https://revshells.com
 
 control-Z
 
-stty raw -echo
+stty raw -echo; fg
+enter
+enter
 
 ## SSH tunnel
 ssh -L local_port:target_ip:target_port id@ip
