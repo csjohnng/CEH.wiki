@@ -40,11 +40,10 @@ https://revshells.com
 #### c2 command
      python -c "import pty;pty.spawn('/bin/bash')"
 
-control-Z
-
-stty raw -echo; fg
-enter
-enter
+     Ctrl-Z
+     stty raw -echo; fg
+     enter
+     enter
 
 ## SSH tunnel
 ssh -L local_port:target_ip:target_port id@ip
