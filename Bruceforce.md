@@ -11,3 +11,7 @@ protocols: Asterisk, AFP, Cisco AAA, Cisco auth, Cisco enable, CVS, Firebird, FT
 # identify hash
    hash-identifier
 
+## John the ripper
+     john --wordlist=/path_to_wordlist hash.txt
+
+## hash cat
