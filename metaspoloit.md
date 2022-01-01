@@ -24,7 +24,5 @@ https://gist.github.com/ninp0/efd3f374725fba0427edfe63ca4953f1
 
 ## List Payloads and Grep Based on Desired Payload
      ./msfvenom -l payloads | grep shell_reverse_tcp
-List 
-## Options for a Respective Payload
-
+## List Options for a Respective Payload
      ./msfvenom -p windows/shell_reverse_tcp --list-options
