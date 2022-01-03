@@ -16,5 +16,7 @@ smbget -R smb://10.10.227.110/anonymous
 
 
 ## Impact
-https://github.com/SecureAuthCorp/impacket
+[impacket](https://github.com/SecureAuthCorp/impacket)
+
+[AD enum](https://book.hacktricks.xyz/windows/active-directory-methodology)
 
