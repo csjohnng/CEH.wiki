@@ -26,3 +26,9 @@ https://gist.github.com/ninp0/efd3f374725fba0427edfe63ca4953f1
      ./msfvenom -l payloads | grep shell_reverse_tcp
 ## List Options for a Respective Payload
      ./msfvenom -p windows/shell_reverse_tcp --list-options
+
+
+
+## Cheat Sheet
+[Cheat sheet](https://gist.github.com/ninp0/efd3f374725fba0427edfe63ca4953f1). 
+[Reverse cheatsheet](https://github.com/rapid7/metasploit-framework/wiki/How-to-use-a-reverse-shell-in-Metasploit)
