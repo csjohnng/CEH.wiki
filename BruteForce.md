@@ -22,6 +22,8 @@ protocols: Asterisk, AFP, Cisco AAA, Cisco auth, Cisco enable, CVS, Firebird, FT
 # Directory Brucerforce
 ## FUFF
      ffuf -w /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt  -u http://10.10.218.53/FUZZ
+### Fuff DNS
+     ffuf -w /usr/share/wordlists/SecLists/Discovery/DNS/namelist.txt -H "Host: FUZZ.acmeitsupport.thm" -u http://10.10.67.7 -fs {size}
 
 ## Dird
      dirb http://10.10.218.53/ /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt
