@@ -21,14 +21,14 @@ protocols: Asterisk, AFP, Cisco AAA, Cisco auth, Cisco enable, CVS, Firebird, FT
 
 # Directory Brucerforce
 ## FUFF
-     ffuf -w /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt -u http://10.10.218.53/FUZZ
+     ffuf -w /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt  -u http://10.10.218.53/FUZZ
 
 ## Dird
      dirb http://10.10.218.53/ /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt
 
 ## GoBuster
 ### dir enum
-    gobuster dir --url http://10.10.218.53/ -w /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt
+    gobuster dir --url http://10.10.218.53/ -w /usr/share/wordlists/SecLists/Discovery/Web-Content/common.txt -x ".txt,.html,.asp,.php" -t 100 -o result.txt
 ### Fuzz the value of a parameter
     gobuster fuzz --url [https://example.com/?parameter=FUZZ] --wordlist [path/to/file]
 ### Fuzz the name of a parameter
